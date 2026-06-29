@@ -1,0 +1,38 @@
+{
+    "40675197": {
+        "nombre": "Lucas",
+        "apellido": "Mendez",
+        "edad": 28,
+        "nota": 9.0
+    },
+    "16593993": {
+        "nombre": "Adrian",
+        "apellido": "Mendez",
+        "edad": 80,
+        "nota": 10.0
+    },
+    "14825341": {
+        "nombre": "Fernando",
+        "apellido": "Tronconi",
+        "edad": 64,
+        "nota": 10.0
+    },
+    "38175364 ": {
+        "nombre": "Jonathan",
+        "apellido": "Tronconi",
+        "edad": 32,
+        "nota": 4.0
+    },
+    "38400603": {
+        "nombre": "Brenda",
+        "apellido": "Tapari",
+        "edad": 31,
+        "nota": 7.0
+    },
+    "42721792": {
+        "nombre": "Ariadna",
+        "apellido": "Tronconi",
+        "edad": 25,
+        "nota": 6.0
+    }
+}
